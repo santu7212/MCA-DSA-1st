@@ -1,28 +1,36 @@
- 
-#include <stdio.h>
 
-void input(int arr[], int n) {
+#include <stdio.h>
+#include <conio.h>
+
+void input(int arr[], int n)
+{
     printf("Enter %d array elements:\n", n);
 
-    for (int i = 0; i < n; i++) {
+    for (int i = 0; i < n; i++)
+    {
         scanf("%d", &arr[i]);
     }
 }
 
-void display(int arr[], int n) {
-    for (int i = 0; i < n; i++) {
+void display(int arr[], int n)
+{
+    for (int i = 0; i < n; i++)
+    {
         printf("%d ", arr[i]);
     }
     printf("\n");
 }
 
-int indInsertion(int arr[], int size, int element, int capacity, int index) {
+int indInsertion(int arr[], int size, int element, int capacity, int index)
+{
 
-    if (size >= capacity || index < 0 || index > size) {
+    if (size >= capacity || index < 0 || index > size)
+    {
         return -1;
     }
 
-    for (int i = size - 1; i >= index; i--) {
+    for (int i = size - 1; i >= index; i--)
+    {
         arr[i + 1] = arr[i];
     }
 
@@ -31,7 +39,8 @@ int indInsertion(int arr[], int size, int element, int capacity, int index) {
     return 1;
 }
 
-int main() {
+int main()
+{
 
     int arr[100];
     int size, index, element;
@@ -39,9 +48,10 @@ int main() {
     printf("Enter array size: ");
     scanf("%d", &size);
 
-    if (size < 0 || size >= 100) {
+    if (size < 0 || size >= 100)
+    {
         printf("Invalid size!");
-        return 1;
+        return -1;
     }
 
     input(arr, size);
@@ -52,17 +62,14 @@ int main() {
     printf("Enter index: ");
     scanf("%d", &index);
 
-    printf("Enter element: ");
+    printf("Enter element to be isserrted: ");
     scanf("%d", &element);
 
-    if (indInsertion(arr, size, element, 100, index) == 1) {
-        size++;
-        printf("After insertion: ");
-        display(arr, size);
-    }
-    else {
-        printf("Insertion failed!");
-    }
+    indInsertion(arr, size, element, 100, index);
+    size++;
+    printf("After insertion: ");
+    display(arr, size);
+    getch();
 
     return 0;
 }

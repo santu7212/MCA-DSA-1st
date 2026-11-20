@@ -1,5 +1,6 @@
  
 #include <stdio.h>
+#include<conio.h>
 
 void input(int arr[], int n)
 {
@@ -77,7 +78,7 @@ int main()
     {
         size = size - 1;
 
-        printf("Element deleted successfully!\n");
+        // printf("Element deleted successfully!\n");
         printf("Updated array: ");
         display(arr, size);
     }
@@ -85,6 +86,7 @@ int main()
     {
         printf("Element not found!");
     }
+    getch();
 
     return 0;
 }

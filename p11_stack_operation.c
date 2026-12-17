@@ -70,9 +70,9 @@ struct Node *push(struct Node *top, int x)
         n->next = top;
         top = n;
 
-        printf("%d inserted into the stack.\n", x);
+        printf("%d Pushed into the stack.\n", x);
 
-        return top;
+         
     }
 
     return top;
@@ -90,7 +90,7 @@ struct Node *pop(struct Node *tp)
         struct Node *n = tp;
         tp = tp->next;
 
-        printf("Deleted element is %d\n", n->data);
+        printf("Popped element is %d\n", n->data);
 
         free(n);
 
@@ -103,9 +103,9 @@ int main()
 {
     int choice, value;
 
-    printf("\n--- STACK MENU (LINKED LIST) ---\n");
-    printf("1. Insert\n");
-    printf("2. Delete\n");
+    printf("\n--- STACK MENU ---\n");
+    printf("1. Push\n");
+    printf("2. Pop\n");
     printf("3. Display\n");
     printf("4. Exit\n");
 

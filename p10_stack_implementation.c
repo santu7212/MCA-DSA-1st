@@ -1,3 +1,4 @@
+ 
 #include <stdio.h>
 #include <conio.h>
 #include <stdlib.h>
@@ -97,9 +98,7 @@ int main()
         printf("1. Push\n");
         printf("2. Pop\n");
         printf("3. Display\n");
-        printf("4. Check isFull\n");
-        printf("5. Check isEmpty\n");
-        printf("6. Exit\n");
+        printf("4. Exit\n");
 
         printf("Enter your choice: ");
         scanf("%d", &choice);
@@ -126,28 +125,6 @@ int main()
             break;
 
         case 4:
-            if (isFull(sp))
-            {
-                printf("Stack is Full.\n");
-            }
-            else
-            {
-                printf("Stack is not Full.\n");
-            }
-            break;
-
-        case 5:
-            if (isEmpty(sp))
-            {
-                printf("Stack is Empty.\n");
-            }
-            else
-            {
-                printf("Stack is not Empty.\n");
-            }
-            break;
-
-        case 6:
             printf("Exiting program...\n");
             break;
 
@@ -155,7 +132,7 @@ int main()
             printf("Invalid choice! Please try again.\n");
         }
 
-    } while (choice != 6);
+    } while (choice != 4);
 
     free(sp->arr);
     free(sp);
@@ -163,3 +140,4 @@ int main()
     getch();
     return 0;
 }
+ 

@@ -14,7 +14,7 @@ struct Node *r = NULL;
 
 void traversal(struct Node *ptr)
 {
-    printf("\nPrinting the elements of the linked list\n");
+    printf("\nPrinting the elements of the Queue\n");
 
     if (ptr == NULL)
     {
